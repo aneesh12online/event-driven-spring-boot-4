@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>com.tripdesk</groupId><artifactId>tripdesk</artifactId><version>1.0.0</version></parent>
+  <artifactId>ch02-contracts</artifactId>
+  <dependencies>
+    <dependency><groupId>com.tripdesk</groupId><artifactId>tripdesk-common</artifactId><version>${project.version}</version></dependency>
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
+  </dependencies>
+</project>

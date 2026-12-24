@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-parent</artifactId><version>4.2.1</version><relativePath/></parent>
+  <groupId>com.tripdesk</groupId><artifactId>tripdesk</artifactId><version>1.0.0</version><packaging>pom</packaging>
+  <properties>
+    <java.version>21</java.version>
+    <spring-modulith.version>2.2.0</spring-modulith.version>
+    <temporal.version>1.42.0</temporal.version>
+    <axon.version>5.4.3</axon.version>
+  </properties>
+  <modules>
+    <module>tripdesk-common</module>
+    <module>tripdesk-test</module>
+    <module>tripdesk-messaging</module>
+    <module>ch01-dual-write</module>
+    <module>ch02-contracts</module>
+    <module>ch04-outbox</module>
+    <module>ch06-idempotency</module>
+    <module>ch07-modulith</module>
+    <module>ch09-choreography</module>
+    <module>ch10-orchestrator</module>
+    <module>ch11-temporal</module>
+    <module>ch13-cqrs</module>
+    <module>ch14-projections</module>
+    <module>ch16-aggregate</module>
+    <module>ch17-eventstore</module>
+    <module>ch18-evolution</module>
+    <module>ch19-axon</module>
+    <module>ch20-testing</module>
+    <module>ch21-observability</module>
+    <module>ch22-security</module>
+  </modules>
+  <dependencyManagement><dependencies>
+    <dependency><groupId>org.springframework.modulith</groupId><artifactId>spring-modulith-bom</artifactId><version>${spring-modulith.version}</version><type>pom</type><scope>import</scope></dependency>
+  </dependencies></dependencyManagement>
+</project>

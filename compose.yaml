@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17
+    ports: ["5432:5432"]
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-tripdesk}
+      POSTGRES_DB: tripdesk
+  kafka:
+    image: apache/kafka:4.2.0
+    ports: ["9092:9092"]
+  temporal:
+    image: temporalio/temporal:latest
+    command: ["server", "start-dev", "--ip", "0.0.0.0"]
+    ports: ["7233:7233", "8233:8233"]

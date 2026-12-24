@@ -1,0 +1,6 @@
+spring:
+  temporal:
+    connection:
+      target: ${TEMPORAL_ADDRESS:localhost:7233}
+    workers-auto-discovery:
+      packages: com.tripdesk.ch11
